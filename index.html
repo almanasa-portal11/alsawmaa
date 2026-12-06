@@ -46,7 +46,7 @@ input,select,textarea{font:inherit;padding:8px 14px;border:1px solid var(--line)
 .tabs button[aria-pressed=true]{background:var(--g);color:var(--paper);border-color:var(--g)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips a:hover{border-color:var(--g)}
 .cv{display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font:700 12px/1.4 "Reem Kufi",sans-serif;padding:8px;border-radius:6px;outline:1px solid #fff6;outline-offset:-5px;overflow:hidden;width:64px;height:92px;flex:none;box-shadow:-3px 3px 0 #0002}
-.cv.l{width:190px;height:270px;font-size:22px;padding:18px}
+.cv.im{padding:0;object-fit:cover;background:var(--line);outline:0}.cv.l{width:190px;height:270px;font-size:22px;padding:18px}
 .row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .row h3{font-size:19px}.row h3 a{text-decoration:none}.row h3 a:hover{color:var(--g)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mut);font-size:15px}.meta a{color:var(--g)}
@@ -69,7 +69,7 @@ dialog li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;bord
 footer{background:var(--g);color:var(--paper);padding:30px 0;font-size:15px}
 :root[data-theme=dark] footer{color:#0d1712}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
-@media(max-width:700px){.hero .wrap,.det{grid-template-columns:1fr}.arch{order:-1;width:220px}nav{display:none}.row{grid-template-columns:64px 1fr}.row>button{grid-column:2;justify-self:start}.cv.l{width:150px;height:215px}}
+@media(max-width:700px){.hero .wrap,.det{grid-template-columns:1fr}.arch{order:-1;width:220px}nav{display:none}.row{grid-template-columns:64px 1fr}.row>button{grid-column:2;justify-self:start}.cv.im{padding:0;object-fit:cover;background:var(--line);outline:0}.cv.l{width:150px;height:215px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -94,7 +94,10 @@ const names=[...new Set([...AUTHORS,...B.map(b=>b.a)].filter(a=>a&&a!=="مجمو
 const of=n=>B.map((b,i)=>({...b,id:i})).filter(b=>b.a&&nm(b.a)===n);
 const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const al=n=>`<a href="#/author/${encodeURIComponent(n)}">${n}</a>`;
-const cv=(b,l)=>`<div class="cv${l?" l":""}" style="background:${COL[b.id%5]}"><span>${b.t}</span></div>`;
+const M=window.META||{};
+const cv=(b,l)=>{const m=M[b.id],g=`<div class="cv${l?" l":""}" style="background:${COL[b.id%5]}"><span>${b.t}</span></div>`;
+ if(!m||!m.c)return g;const[i,k]=m.c.split("/");
+ return `<img class="cv im${l?" l":""}" src="https://cdn.samawy.com/book/${i}/display/${l||m.t===0?"":"thumbnail_"}${k}.jpg" alt="غلاف كتاب ${b.t}" loading="lazy" onerror="this.outerHTML=this.dataset.f" data-f='${g.replace(/'/g,"&#39;")}'>`};
 const row=b=>`<article class="row"><a href="#/book/${b.id}" tabindex="-1" aria-hidden="true">${cv(b)}</a><div><h3><a href="#/book/${b.id}">${b.t}</a></h3><div class="meta">${b.a?al(nm(b.a)):""}<span>${b.y}</span><span>${CAT[b.c]}</span></div></div><button class="btn o s" data-add="${b.id}">أضف للسلة</button></article>`;
 const all=B.map((b,i)=>({...b,id:i}));
 let cart=[];try{cart=JSON.parse(localStorage.cart||"[]")}catch(e){}
@@ -114,7 +117,7 @@ books(){return `<div class="wrap page"><h2>إصدارات الدار</h2><p clas
 authors(){return `<div class="wrap page"><h2>مؤلفو الدار</h2><p class="sub">اضغط على اسم الكاتب لعرض صفحته وإصداراته.</p><div class="chips">${names.map(n=>`<a href="#/author/${encodeURIComponent(n)}">${n}${of(n).length?` (${of(n).length})`:""}</a>`).join("")}</div></div>`},
 book(i){const b=all[i];if(!b)return V.nf();const n=b.a&&nm(b.a);
 const same=n?of(n).filter(x=>x.id!=b.id):[],rel=all.filter(x=>x.c===b.c&&x.id!=b.id&&!same.includes(x)).slice(0,4);
-return `<div class="wrap page"><div class="det">${cv(b,1)}<div><h1>${b.t}</h1><div class="meta">${n?al(n):""}<span>${CAT[b.c]}</span>${b.y?`<span>${b.y}</span>`:""}${b.i?`<span>ISBN <bdi>${b.i}</bdi></span>`:""}</div><div class="acts"><button class="btn" data-add="${b.id}">أضف للسلة</button><a class="btn o" target="_blank" rel="noopener" href="${wa(`مرحبًا، أرغب بطلب كتاب «${b.t}» من إصدارات دار الصومعة.`)}">اطلب الآن عبر واتساب</a><button class="btn o" data-share="${b.t}">مشاركة الكتاب</button></div></div></div>`
+return `<div class="wrap page"><div class="det">${cv(b,1)}<div><h1>${b.t}</h1><div class="meta">${n?al(n):""}<span>${CAT[b.c]}</span>${b.y?`<span>${b.y}</span>`:""}${b.i?`<span>ISBN <bdi>${b.i}</bdi></span>`:""}${M[i]&&M[i].p?`<span>${M[i].p} صفحة</span>`:""}${M[i]&&M[i].l?`<span>${M[i].l}</span>`:""}</div>${M[i]&&M[i].d?`<p>${M[i].d}</p>`:""}<div class="acts"><button class="btn" data-add="${b.id}">أضف للسلة</button><a class="btn o" target="_blank" rel="noopener" href="${wa(`مرحبًا، أرغب بطلب كتاب «${b.t}» من إصدارات دار الصومعة.`)}">اطلب الآن عبر واتساب</a><button class="btn o" data-share="${b.t}">مشاركة الكتاب</button></div></div></div>`
 +(same.length?`<h2 class="k">مؤلفات أخرى لـ${n}</h2>${same.map(row).join("")}`:"")+(rel.length?`<h2 class="k">كتب مشابهة</h2>${rel.map(row).join("")}`:"")+`</div>`},
 author(n){const L=of(n);return `<div class="wrap page"><div class="ah"><div class="av" aria-hidden="true">${n[0]}</div><div><h1>${n}</h1><p class="sub" style="margin:0">${L.length?`${L.length} من إصدارات الدار`:"من مؤلفي الدار"}</p></div></div><div class="acts"><button class="btn o s" data-share="${n}">مشاركة الصفحة</button></div>${L.length?L.map(row).join(""):`<p class="none">لم تُفهرس كتب لهذا الكاتب بعد. للاستفسار عن أعماله تواصل معنا عبر واتساب.</p>`}<p style="margin-top:20px"><a href="#/authors">كل المؤلفين</a></p></div>`},
 nf(){return `<div class="wrap page"><h2>الصفحة غير موجودة</h2><p><a href="#/">العودة إلى الرئيسية</a></p></div>`}};
