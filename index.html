@@ -4,166 +4,143 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الصومعة للنشر والتوزيع والترجمة</title>
-<meta name="description" content="دار الصومعة للنشر والتوزيع والترجمة: روايات وقصص وأدب أطفال ودراسات وترجمات. تصفّح إصداراتنا واطلب كتابك عبر واتساب.">
+<meta name="description" content="دار الصومعة للنشر والتوزيع والترجمة: روايات وأدب أطفال وفكر ودراسات. تصفّح الإصدارات واطلبها عبر واتساب.">
 <link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--g:#1f4d3f;--g2:#2f6b57;--sage:#b8c6ae;--paper:#f8fbf2;--ink:#17261f;--mut:#566a5f;--palm:#8a6a3b;--card:#fff;--line:#d5dfcb;--r:18px}
-:root[data-theme=dark]{--g:#9fd0b9;--g2:#7fb89d;--sage:#26382f;--paper:#101a15;--ink:#e8f0ea;--mut:#9db0a5;--palm:#d1ad6f;--card:#16231c;--line:#2a3d33}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--g:#9fd0b9;--g2:#7fb89d;--sage:#26382f;--paper:#101a15;--ink:#e8f0ea;--mut:#9db0a5;--palm:#d1ad6f;--card:#16231c;--line:#2a3d33}}
+:root{--g:#1f4d3f;--sage:#b8c6ae;--paper:#f8fbf2;--ink:#17261f;--mut:#566a5f;--palm:#8a6a3b;--card:#fff;--line:#d5dfcb;--r:16px}
+:root[data-theme=dark]{--g:#9fd0b9;--sage:#26382f;--paper:#101a15;--ink:#e8f0ea;--mut:#9db0a5;--palm:#d1ad6f;--card:#16231c;--line:#2a3d33}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--g:#9fd0b9;--sage:#26382f;--paper:#101a15;--ink:#e8f0ea;--mut:#9db0a5;--palm:#d1ad6f;--card:#16231c;--line:#2a3d33}}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:18px/1.9 "Noto Naskh Arabic",serif}
-h1,h2,h3,.brand{font-family:"Aref Ruqaa",serif;font-weight:700;line-height:1.4}
-a{color:inherit}
+body{background:var(--paper);color:var(--ink);font:17px/1.8 Cairo,sans-serif}
+h1,h2,h3,.brand{font-family:"Reem Kufi",sans-serif;font-weight:700;line-height:1.5}
+a{color:inherit}button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--palm);outline-offset:3px}
-.wrap{max-width:1100px;margin:auto;padding:0 20px}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:16px;padding-block:8px}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-block:8px}
 .brand{font-size:24px;color:var(--g);text-decoration:none;margin-inline-end:auto}
-nav{display:flex;gap:18px;font-size:16px}
-nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--g)}
-button{font:inherit;cursor:pointer}
-.ic{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;width:40px;height:40px}
-.hero{background:var(--sage);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-block:56px}
-.hero h1{font-size:clamp(34px,5vw,54px);color:var(--g)}
-.hero p{max-width:34em;margin:14px 0 24px;color:var(--ink)}
-.arch{width:min(100%,380px);justify-self:center;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid var(--paper);box-shadow:0 0 0 2px var(--g)}
-.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 48%;transform:scale(1.5)}
-.btn{display:inline-block;padding:10px 24px;border-radius:999px;background:var(--g);color:var(--paper);text-decoration:none;border:0;font-weight:600}
+nav{display:flex;gap:16px;font-size:15px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--g)}
+.ic{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-width:40px;height:40px;padding:0 12px}
+.hero{background:var(--sage)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-block:48px}
+.hero h1{font-size:clamp(30px,4.6vw,46px);color:var(--g)}
+.hero p{max-width:32em;margin:12px 0 22px}
+.arch{width:min(100%,340px);justify-self:center;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;border:6px solid var(--paper);box-shadow:0 0 0 2px var(--g)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.5)}
+.btn{display:inline-block;padding:8px 22px;border-radius:999px;background:var(--g);color:var(--paper);text-decoration:none;border:0;font-weight:600}
 :root[data-theme=dark] .btn{color:#0d1712}
-.btn.o{background:none;color:var(--g);border:2px solid var(--g);margin-inline-start:10px}
-section{padding:64px 0}
-h2{font-size:36px;color:var(--g);margin-bottom:6px}
-.sub{color:var(--mut);margin-bottom:24px}
-.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-input,select,textarea{font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);width:100%}
-.tools input{flex:1 1 240px;width:auto}.tools select{width:auto}
-.shelf{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px;padding:20px 18px 0;border-bottom:14px solid var(--palm);border-radius:6px;min-height:290px}
-.spine{writing-mode:vertical-rl;border:0;border-radius:4px 4px 2px 2px;color:#fff;padding:14px 6px;font:700 16px/1.2 "Aref Ruqaa",serif;text-align:right;transition:transform .2s;box-shadow:inset -3px 0 0 #0003}
-.spine:hover,.spine:focus-visible{transform:translateY(-14px)}
-.none{padding:30px;color:var(--mut)}
-dialog{border:0;border-radius:var(--r);padding:28px;max-width:460px;width:92%;background:var(--card);color:var(--ink);margin:auto}
+.btn.o{background:none;color:var(--g);border:2px solid var(--g)}
+.btn.s{padding:4px 16px;font-size:15px}
+section{padding:48px 0}.alt{background:var(--sage)}
+h2{font-size:32px;color:var(--g)}.sub{color:var(--mut);margin-bottom:20px}.alt .sub{color:var(--ink)}
+.page{padding-block:36px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+input,select,textarea{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);width:100%}
+.tools input{flex:1 1 220px;width:auto}.tools select{width:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button,.chips a{padding:2px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:15px}
+.tabs button[aria-pressed=true]{background:var(--g);color:var(--paper);border-color:var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips a:hover{border-color:var(--g)}
+.cv{display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font:700 12px/1.4 "Reem Kufi",sans-serif;padding:8px;border-radius:6px;outline:1px solid #fff6;outline-offset:-5px;overflow:hidden;width:64px;height:92px;flex:none;box-shadow:-3px 3px 0 #0002}
+.cv.l{width:190px;height:270px;font-size:22px;padding:18px}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:19px}.row h3 a{text-decoration:none}.row h3 a:hover{color:var(--g)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mut);font-size:15px}.meta a{color:var(--g)}
+.none{padding:28px 0;color:var(--mut)}
+.det{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:start}
+.det h1{font-size:34px;color:var(--g)}.det .meta{margin:8px 0 18px;font-size:16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.av{width:84px;height:84px;border-radius:50%;background:var(--g);color:var(--paper);display:grid;place-items:center;font:700 38px "Reem Kufi"}
+.ah{display:flex;gap:18px;align-items:center;margin-bottom:24px}
+h2.k{font-size:24px;margin:34px 0 4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}.alt .card{border-color:transparent}
+.card h3{font-size:22px;color:var(--g)}
+form{display:grid;gap:10px;max-width:500px}
+dialog{border:0;border-radius:var(--r);padding:24px;max-width:480px;width:92%;background:var(--card);color:var(--ink);margin:auto}
 dialog::backdrop{background:#0008}
-dialog h3{font-size:28px;color:var(--g)}
-dialog dl{margin:14px 0 20px;color:var(--mut)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{padding:2px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:16px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.card h3{font-size:26px;color:var(--g)}
-.alt{background:var(--sage)}
-.alt .card{border-color:transparent}
-form{display:grid;gap:12px;max-width:520px}
-footer{background:var(--g);color:var(--paper);padding:36px 0;font-size:16px}
+dialog li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);list-style:none}
+#toast{position:fixed;bottom:20px;inset-inline:0;margin:auto;width:max-content;max-width:90%;background:var(--g);color:var(--paper);padding:6px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+footer{background:var(--g);color:var(--paper);padding:30px 0;font-size:15px}
 :root[data-theme=dark] footer{color:#0d1712}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.arch{order:-1;width:240px}nav{display:none}}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+@media(max-width:700px){.hero .wrap,.det{grid-template-columns:1fr}.arch{order:-1;width:220px}nav{display:none}.row{grid-template-columns:64px 1fr}.row>button{grid-column:2;justify-self:start}.cv.l{width:150px;height:215px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="#top">الصومعة</a>
-<nav><a href="#books">الإصدارات</a><a href="#authors">المؤلفون</a><a href="#services">خدماتنا</a><a href="#submit">قدّم مخطوطتك</a><a href="#contact">تواصل</a></nav>
+<a class="brand" href="#/">الصومعة</a>
+<nav><a href="#/books">الإصدارات</a><a href="#/authors">المؤلفون</a><a href="#/services">خدماتنا</a><a href="#/submit">قدّم مخطوطتك</a><a href="#/contact">تواصل</a></nav>
+<button class="ic" id="cartb" aria-label="سلة الطلب">السلة <b id="cn">0</b></button>
 <button class="ic" id="theme" aria-label="تبديل الوضع الداكن">◐</button>
 </div></header>
-
-<main id="top">
-<div class="hero"><div class="wrap">
-<div>
-<h1>كلمة تُكتب هنا، وتصل إلى قارئها حيث كان</h1>
-<p>الصومعة دار نشر وتوزيع وترجمة. نصدر الرواية والقصة وأدب الأطفال والدراسات، ونوصل الكتاب إلى القرّاء في أنحاء العالم العربي.</p>
-<a class="btn" href="#books">تصفّح الإصدارات</a><a class="btn o" href="#submit">قدّم مخطوطتك</a>
-</div>
-<div class="arch"><img src="assets/logo.jpg" alt="شعار الصومعة للنشر والتوزيع والترجمة"></div>
-</div></div>
-
-<section id="books"><div class="wrap">
-<h2>رفّ الإصدارات</h2>
-<p class="sub" id="count"></p>
-<div class="tools">
-<input id="q" type="search" placeholder="ابحث بعنوان الكتاب أو اسم المؤلف" aria-label="بحث">
-<select id="yr" aria-label="السنة"><option value="">كل السنوات</option></select>
-</div>
-<div class="shelf" id="shelf"></div>
-<p class="sub" style="margin-top:14px">اضغط على أي كتاب لعرض بياناته وطلبه.</p>
-</div></section>
-
-<section id="authors" class="alt"><div class="wrap">
-<h2>مؤلفو الدار</h2>
-<p class="sub">أسماء كتّاب ظهرت أعمالهم ضمن إصدارات الدار.</p>
-<div class="chips" id="chips"></div>
-</div></section>
-
-<section id="services"><div class="wrap">
-<h2>خدماتنا</h2>
-<p class="sub">ثلاث خدمات تغطي رحلة الكتاب كاملة.</p>
-<div class="cols">
-<div class="card"><h3>النشر</h3><p>مراجعة المخطوط وتحريره وتصميم الغلاف والإخراج الداخلي، ثم الطباعة والإصدار.</p></div>
-<div class="card"><h3>التوزيع</h3><p>عرض الكتب في المعارض والمتاجر والفهارس، وإيصالها إلى القرّاء.</p></div>
-<div class="card"><h3>الترجمة</h3><p>ترجمة الأعمال الأدبية والفكرية من لغات أخرى إلى العربية وبالعكس.</p></div>
-</div></div></section>
-
-<section id="submit" class="alt"><div class="wrap">
-<h2>قدّم مخطوطتك</h2>
-<p class="sub">عبّئ البيانات وسيفتح واتساب برسالة جاهزة إلى فريق الدار.</p>
-<form id="ms">
-<input name="n" placeholder="الاسم" required>
-<input name="t" placeholder="عنوان العمل" required>
-<select name="g"><option>رواية</option><option>قصة قصيرة</option><option>أدب أطفال</option><option>دراسة أو بحث</option><option>ترجمة</option><option>أخرى</option></select>
-<textarea name="d" rows="3" placeholder="نبذة قصيرة عن العمل"></textarea>
-<button class="btn" type="submit">أرسل عبر واتساب</button>
-</form>
-</div></section>
-
-<section id="contact"><div class="wrap">
-<h2>تواصل معنا</h2>
-<p class="sub">الطلبات والاستفسارات تصلنا مباشرة.</p>
-<div class="cols">
-<div class="card"><h3>واتساب</h3><a href="https://wa.me/201019568752" dir="ltr">+20 101 956 8752</a><br><a href="https://wa.me/201093590205" dir="ltr">+20 109 359 0205</a></div>
-<div class="card"><h3>البريد</h3><a href="mailto:elsawmaapuplishing@gmail.com" dir="ltr">elsawmaapuplishing@gmail.com</a></div>
-</div></div></section>
-</main>
-
+<main id="app"></main>
 <footer><div class="wrap"><span>الصومعة للنشر والتوزيع والترجمة</span><span>جميع الحقوق محفوظة © <span id="y"></span></span></div></footer>
-
-<dialog id="dlg"><h3 id="dt"></h3><dl id="dd"></dl>
-<a class="btn" id="order" target="_blank" rel="noopener">اطلب عبر واتساب</a>
-<button class="btn o" id="close">إغلاق</button></dialog>
-
+<dialog id="dlg"><h3>سلة الطلب</h3><ul id="cl"></ul><div class="acts"><a class="btn" id="send" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a><button class="btn o" id="close">إغلاق</button></div></dialog>
+<div id="toast" role="status"></div>
 <script src="data.js"></script>
 <script>
-const WA="201019568752",$=s=>document.querySelector(s),B=window.BOOKS;
-const cols=["#1f4d3f","#2f6b57","#5d7a4e","#8a6a3b","#3b5b52","#6b5a3a"];
+const $=s=>document.querySelector(s),B=BOOKS,WA="201019568752",app=$("#app");
+const CAT={r:"روايات",c:"أطفال",i:"فكر وإسلاميات",s:"دراسات وتنمية",t:"أدب رحلات"};
+const COL=["#1f4d3f","#2f6b57","#5d7a4e","#8a6a3b","#3b5b52"];
+const nm=a=>a.replace(/^د\.\s*/,"").replace(" وآخرون","").trim();
+const names=[...new Set([...AUTHORS,...B.map(b=>b.a)].filter(a=>a&&a!=="مجموعة من المؤلفين").map(nm))];
+const of=n=>B.map((b,i)=>({...b,id:i})).filter(b=>b.a&&nm(b.a)===n);
 const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
-$("#y").textContent=new Date().getFullYear();
-[...new Set(B.map(b=>b.y).filter(Boolean))].sort().reverse().forEach(y=>$("#yr").add(new Option(y,y)));
-$("#chips").innerHTML=AUTHORS.map(a=>`<span>${a}</span>`).join("");
-function draw(){
-  const q=$("#q").value.trim(),y=$("#yr").value;
-  const L=B.map((b,i)=>({...b,i})).filter(b=>(!y||b.y===y)&&(b.t+b.a).includes(q));
-  $("#count").textContent=`${L.length} من ${B.length} إصدارًا`;
-  $("#shelf").innerHTML=L.length?L.map(b=>`<button class="spine" data-i="${b.i}" style="background:${cols[b.i%cols.length]};height:${200+(b.i*37)%80}px;width:${44+(b.i*13)%18}px" aria-label="${b.t}">${b.t.length>32?b.t.slice(0,30)+"…":b.t}</button>`).join(""):`<p class="none">لا توجد نتائج مطابقة.</p>`;
-}
-$("#q").oninput=$("#yr").onchange=draw;draw();
-$("#shelf").onclick=e=>{
-  const s=e.target.closest(".spine");if(!s)return;const b=B[s.dataset.i];
-  $("#dt").textContent=b.t;
-  $("#dd").innerHTML=[b.a&&`المؤلف: ${b.a}`,b.y&&`سنة الإصدار: ${b.y}`,b.i&&`ISBN: <bdi>${b.i}</bdi>`].filter(Boolean).map(x=>`<dd>${x}</dd>`).join("");
-  $("#order").href=wa(`مرحبًا، أرغب بطلب كتاب «${b.t}» من إصدارات دار الصومعة.`);
-  $("#dlg").showModal();
-};
-$("#close").onclick=()=>$("#dlg").close();
+const al=n=>`<a href="#/author/${encodeURIComponent(n)}">${n}</a>`;
+const cv=(b,l)=>`<div class="cv${l?" l":""}" style="background:${COL[b.id%5]}"><span>${b.t}</span></div>`;
+const row=b=>`<article class="row"><a href="#/book/${b.id}" tabindex="-1" aria-hidden="true">${cv(b)}</a><div><h3><a href="#/book/${b.id}">${b.t}</a></h3><div class="meta">${b.a?al(nm(b.a)):""}<span>${b.y}</span><span>${CAT[b.c]}</span></div></div><button class="btn o s" data-add="${b.id}">أضف للسلة</button></article>`;
+const all=B.map((b,i)=>({...b,id:i}));
+let cart=[];try{cart=JSON.parse(localStorage.cart||"[]")}catch(e){}
+const save=()=>{try{localStorage.cart=JSON.stringify(cart)}catch(e){}$("#cn").textContent=cart.length};
+const toast=t=>{const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1800)};
+const st={q:"",c:"",y:""};
+function list(){const L=all.filter(b=>(!st.c||b.c===st.c)&&(!st.y||b.y===st.y)&&(b.t+b.a).includes(st.q));
+  $("#list").innerHTML=L.length?L.map(row).join(""):`<p class="none">لا توجد نتائج. جرّب كلمة أخرى أو اختر «الكل».</p>`;$("#cnt").textContent=`${L.length} من ${B.length} إصدارًا`}
+const V={
+home(){const sec=(id,cls,h,s,c)=>`<section id="${id}" class="${cls}"><div class="wrap"><h2>${h}</h2><p class="sub">${s}</p>${c}</div></section>`;
+return `<div class="hero"><div class="wrap"><div><h1>كلمة تُكتب هنا، وتصل إلى قارئها حيث كان</h1><p>الصومعة دار نشر وتوزيع وترجمة. نصدر الرواية وأدب الأطفال والفكر والدراسات، ونوصل الكتاب إلى القرّاء في أنحاء العالم العربي.</p><a class="btn" href="#/books">تصفّح الإصدارات</a> <a class="btn o" href="#/submit">قدّم مخطوطتك</a></div><div class="arch"><img src="assets/logo.jpg" alt="شعار الصومعة للنشر والتوزيع والترجمة"></div></div></div>`
++sec("new","","أحدث الإصدارات","آخر الكتب المفهرسة للدار.",all.slice(0,6).map(row).join("")+`<p style="margin-top:18px"><a class="btn" href="#/books">كل الإصدارات</a></p>`)
++sec("services","alt","خدماتنا","ثلاث خدمات تغطي رحلة الكتاب كاملة.",`<div class="cols"><div class="card"><h3>النشر</h3><p>مراجعة المخطوط وتحريره وتصميم الغلاف والإخراج الداخلي، ثم الطباعة والإصدار.</p></div><div class="card"><h3>التوزيع</h3><p>عرض الكتب في المعارض والمتاجر والفهارس وإيصالها إلى القرّاء.</p></div><div class="card"><h3>الترجمة</h3><p>ترجمة الأعمال الأدبية والفكرية من لغات أخرى إلى العربية وبالعكس.</p></div></div>`)
++sec("submit","","قدّم مخطوطتك","عبّئ البيانات وسيفتح واتساب برسالة جاهزة إلى فريق الدار.",`<form id="ms"><input name="n" placeholder="الاسم" required><input name="t" placeholder="عنوان العمل" required><select name="g">${["رواية","قصة قصيرة","أدب أطفال","دراسة أو بحث","ترجمة","أخرى"].map(x=>`<option>${x}</option>`).join("")}</select><textarea name="d" rows="3" placeholder="نبذة قصيرة عن العمل"></textarea><button class="btn" type="submit">أرسل عبر واتساب</button></form>`)
++sec("contact","alt","تواصل معنا","الطلبات والاستفسارات تصلنا مباشرة.",`<div class="cols"><div class="card"><h3>واتساب</h3><a href="https://wa.me/201019568752" dir="ltr">+20 101 956 8752</a><br><a href="https://wa.me/201093590205" dir="ltr">+20 109 359 0205</a></div><div class="card"><h3>البريد</h3><a href="mailto:elsawmaapuplishing@gmail.com" dir="ltr">elsawmaapuplishing@gmail.com</a></div></div>`)},
+books(){return `<div class="wrap page"><h2>إصدارات الدار</h2><p class="sub" id="cnt"></p><div class="tools"><input id="q" type="search" placeholder="ابحث بعنوان الكتاب أو اسم المؤلف" aria-label="بحث"><select id="yr" aria-label="السنة"><option value="">كل السنوات</option>${[...new Set(B.map(b=>b.y).filter(Boolean))].sort().reverse().map(y=>`<option>${y}</option>`).join("")}</select></div><div class="tabs" id="tabs"><button data-c="" aria-pressed="true">الكل</button>${Object.entries(CAT).map(([k,v])=>`<button data-c="${k}" aria-pressed="false">${v}</button>`).join("")}</div><div id="list"></div></div>`},
+authors(){return `<div class="wrap page"><h2>مؤلفو الدار</h2><p class="sub">اضغط على اسم الكاتب لعرض صفحته وإصداراته.</p><div class="chips">${names.map(n=>`<a href="#/author/${encodeURIComponent(n)}">${n}${of(n).length?` (${of(n).length})`:""}</a>`).join("")}</div></div>`},
+book(i){const b=all[i];if(!b)return V.nf();const n=b.a&&nm(b.a);
+const same=n?of(n).filter(x=>x.id!=b.id):[],rel=all.filter(x=>x.c===b.c&&x.id!=b.id&&!same.includes(x)).slice(0,4);
+return `<div class="wrap page"><div class="det">${cv(b,1)}<div><h1>${b.t}</h1><div class="meta">${n?al(n):""}<span>${CAT[b.c]}</span>${b.y?`<span>${b.y}</span>`:""}${b.i?`<span>ISBN <bdi>${b.i}</bdi></span>`:""}</div><div class="acts"><button class="btn" data-add="${b.id}">أضف للسلة</button><a class="btn o" target="_blank" rel="noopener" href="${wa(`مرحبًا، أرغب بطلب كتاب «${b.t}» من إصدارات دار الصومعة.`)}">اطلب الآن عبر واتساب</a><button class="btn o" data-share="${b.t}">مشاركة الكتاب</button></div></div></div>`
++(same.length?`<h2 class="k">مؤلفات أخرى لـ${n}</h2>${same.map(row).join("")}`:"")+(rel.length?`<h2 class="k">كتب مشابهة</h2>${rel.map(row).join("")}`:"")+`</div>`},
+author(n){const L=of(n);return `<div class="wrap page"><div class="ah"><div class="av" aria-hidden="true">${n[0]}</div><div><h1>${n}</h1><p class="sub" style="margin:0">${L.length?`${L.length} من إصدارات الدار`:"من مؤلفي الدار"}</p></div></div><div class="acts"><button class="btn o s" data-share="${n}">مشاركة الصفحة</button></div>${L.length?L.map(row).join(""):`<p class="none">لم تُفهرس كتب لهذا الكاتب بعد. للاستفسار عن أعماله تواصل معنا عبر واتساب.</p>`}<p style="margin-top:20px"><a href="#/authors">كل المؤلفين</a></p></div>`},
+nf(){return `<div class="wrap page"><h2>الصفحة غير موجودة</h2><p><a href="#/">العودة إلى الرئيسية</a></p></div>`}};
+function go(){const h=location.hash.slice(2).split("/"),p=h[0],x=decodeURIComponent(h.slice(1).join("/"));
+ const home=["","services","submit","contact"].includes(p);
+ app.innerHTML=home?V.home():V[p]?V[p](x):V.nf();
+ if(p==="books"){Object.assign(st,{q:"",c:"",y:""});list()}
+ if(["services","submit","contact"].includes(p))$("#"+p).scrollIntoView();else scrollTo(0,0);
+ document.title=(p==="book"&&all[x]?all[x].t:p==="author"?x:"")+(["book","author"].includes(p)?" | ":"")+"الصومعة للنشر والتوزيع والترجمة";
+ const f=$("#ms");if(f)f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);open(wa(`مرحبًا، أودّ تقديم مخطوطة.\nالاسم: ${d.get("n")}\nالعنوان: ${d.get("t")}\nالنوع: ${d.get("g")}\nنبذة: ${d.get("d")}`),"_blank")}}
+addEventListener("hashchange",go);
+document.addEventListener("input",e=>{if(e.target.id==="q"){st.q=e.target.value.trim();list()}});
+document.addEventListener("change",e=>{if(e.target.id==="yr"){st.y=e.target.value;list()}});
+document.addEventListener("click",async e=>{const t=e.target;
+ if(t.dataset.c!==undefined&&t.closest("#tabs")){st.c=t.dataset.c;document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b===t));list()}
+ if(t.dataset.add!==undefined){const i=+t.dataset.add;if(cart.includes(i))toast("الكتاب في السلة بالفعل");else{cart.push(i);save();toast("أُضيف إلى السلة")}}
+ if(t.dataset.share){const u=location.href;try{if(navigator.share)await navigator.share({title:t.dataset.share,url:u});else{await navigator.clipboard.writeText(u);toast("نُسخ الرابط")}}catch(e){}}
+ if(t.dataset.rm!==undefined){cart.splice(+t.dataset.rm,1);save();cl()}});
+function cl(){$("#cl").innerHTML=cart.length?cart.map((i,k)=>`<li><span>${B[i].t}</span><button class="ic" data-rm="${k}" aria-label="حذف">×</button></li>`).join(""):`<li>السلة فارغة. أضف كتبًا من صفحة الإصدارات.</li>`;
+ $("#send").hidden=!cart.length;$("#send").href=wa("مرحبًا، أرغب بطلب الكتب التالية من دار الصومعة:\n"+cart.map((i,k)=>`${k+1}. ${B[i].t}`).join("\n"))}
+$("#cartb").onclick=()=>{cl();$("#dlg").showModal()};$("#close").onclick=()=>$("#dlg").close();
 $("#dlg").onclick=e=>{if(e.target.id==="dlg")e.target.close()};
-$("#ms").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
-  open(wa(`مرحبًا، أودّ تقديم مخطوطة.\nالاسم: ${f.get("n")}\nالعنوان: ${f.get("t")}\nالنوع: ${f.get("g")}\nنبذة: ${f.get("d")}`),"_blank")};
-const root=document.documentElement,sv=(()=>{try{return localStorage.theme}catch(e){}})();
-if(sv)root.dataset.theme=sv;
+$("#y").textContent=new Date().getFullYear();
+const root=document.documentElement;try{if(localStorage.theme)root.dataset.theme=localStorage.theme}catch(e){}
 $("#theme").onclick=()=>{const d=(root.dataset.theme||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="dark"?"light":"dark";root.dataset.theme=d;try{localStorage.theme=d}catch(e){}};
+cart=cart.filter(i=>B[i]);save();go();
 </script>
 </body>
 </html>
